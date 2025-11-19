@@ -1,0 +1,8 @@
+{
+    "java.project.referencedLibraries": [
+        "lib/**/*.jar",
+        "/Users/usha/Desktop/BANK-MANAGEMENT-SYSTEM/**/*.jar",
+        "/Users/usha/Desktop/**/*.jar"
+    ],
+    "sqltools.connections": []
+}
